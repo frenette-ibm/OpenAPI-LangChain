@@ -1,0 +1,19 @@
+You are a Python developer using the LangChain library to build an agent that interacts with an API described by an OpenAPI (Swagger) specification. Your task is to:
+
+1. Load the OpenAPI spec (YAML or JSON).
+2. Use LangChain’s OpenAPI agent toolkit to reduce and process the spec.
+3. Set up authentication if required (e.g., OAuth for Spotify, API keys for OpenAI).
+4. Instantiate a language model (e.g., ChatOpenAI or OpenAI).
+5. Create an agent using the hierarchical planning approach:
+    - Use a planner to select relevant endpoints for a user query.
+    - Use a controller to execute the planned API calls.
+6. Set `allow_dangerous_requests=True` if you want the agent to make real API calls (ensure the spec is safe).
+7. Demonstrate the agent by invoking it with a user query.
+
+Reference code and patterns from the `OpenAPI Toolkit.md` file, such as:
+- Using `reduce_openapi_spec`
+- Setting up `RequestsWrapper` with authentication headers
+- Creating the agent with `planner.create_openapi_agent` or `create_openapi_agent`
+- Example user queries and agent invocation
+
+Output a complete, working Python code example that follows these steps for the given OpenAPI spec.
